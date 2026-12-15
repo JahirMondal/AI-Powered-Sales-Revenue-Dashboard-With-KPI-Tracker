@@ -1,297 +1,327 @@
-# 📊 AI-Powered Excel Automation & Analytics Workbook
+# 📊 AI-Powered Excel Automation & Sales Analytics Dashboard
 
-### Transforming Microsoft Excel into an AI-Powered Data Analytics Platform
+### An Intelligent Excel-Based Analytics Solution Integrating Google Gemini AI, VBA Automation, and Interactive Data Visualization.
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Platform-Microsoft%20Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" />
-  <img src="https://img.shields.io/badge/Language-VBA-blue?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/AI-Gemini%20API-8E75B2?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Integration-REST%20API-orange?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Status-Completed-success?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Microsoft%20Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" />
+  <img src="https://img.shields.io/badge/VBA-Automation-blue?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Google-Gemini%20AI-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" />
+  <img src="https://img.shields.io/badge/API-REST-orange?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Status-Developed-success?style=for-the-badge" />
 </p>
 
 ---
 
-## 🖼️ Project Showcase
+## 📌 Overview
 
-### 📊 Interactive Analytics Dashboard
+**AI-Powered Excel Automation & Sales Analytics Dashboard** is an advanced Microsoft Excel project that combines traditional data analytics, VBA automation, interactive dashboards, and Generative AI.
+
+The project is designed to transform raw sales data into meaningful business insights while reducing repetitive manual operations.
+
+It integrates **Google Gemini AI directly into an Excel-based workflow** through custom VBA programming and REST API communication.
+
+Users can explore sales performance through interactive visualizations, filter business data using slicers, automate dashboard operations, and ask AI-powered questions about their sales dataset.
+
+The project demonstrates how Microsoft Excel can be extended beyond traditional spreadsheet analysis into an intelligent, automated business analytics environment.
+
+## 🖼️ Project Preview
+
+### 📊 Interactive Sales Analytics Dashboard
+
 ![Dashboard Preview](dashboard.png)
 
-### 🎯 Key Performance Indicators (KPIs)
+### 🎯 Key Performance Indicators
+
 ![KPI Preview](kpi.png)
 
-### ⚙️ Macro Buttons & Automation
+### ⚙️ VBA Macro Automation
+
 ![Macro Buttons](macros.png)
 
 ### 🎛️ Interactive Data Slicers
-![Slicers](slicers.png)
 
-### 📈 Dynamic Charts & Visualizations
+![Interactive Slicers](slicers.png)
+
+### 📈 Sales Data Visualizations
+
 ![Charts](charts.png)
 
 ---
 
-## 📌 Executive Summary
+## ✨ Core Features
 
-The **AI-Powered Excel Automation & Analytics Workbook** is designed to eliminate repetitive data processing tasks by integrating Large Language Model (LLM) capabilities directly into Microsoft Excel.
+### 1. 📊 Interactive Sales Dashboard
 
-Data analysts often spend significant time cleaning unstructured data, categorizing text, summarizing feedback, and generating insights using external tools.
+A centralized dashboard designed to monitor business performance through visual analytics.
 
-This project bridges that gap through a macro-enabled Excel workbook (`Project.xlsm`) that connects Microsoft Excel with an external AI API.
+- Total Sales
+- Total Profit
+- Profit Margin
+- Total Quantity
+- Sales performance analysis
+- Dynamic charts and visualizations
 
-By developing custom VBA User-Defined Functions (UDFs), the workbook allows users to execute AI-powered operations directly from Excel cells using familiar worksheet formulas.
+### 2. 🤖 Google Gemini AI Integration
 
-**The result:** An intelligent spreadsheet environment that combines traditional Excel analytics, AI-powered text processing, interactive dashboards, and VBA automation in a single workbook.
+Integrated Google Gemini AI into Microsoft Excel using VBA and REST API communication.
+
+- AI-powered sales data analysis.
+- Natural-language business questions.
+- Automated sales summary generation.
+- AI-generated business insights.
+- Results displayed directly inside the Excel workbook.
+
+Users can enter questions in the **AI Assistant** worksheet and execute them using the `ASK GEMINI` button.
+
+### 3. ⚡ VBA Macro Automation
+
+Developed custom VBA macros to automate repetitive dashboard operations.
+
+- Dashboard refresh automation.
+- Reset all slicer selections.
+- AI Assistant button functionality.
+- Automated sales summary preparation.
+- API request and response handling.
+
+### 4. 🎛️ Interactive Slicers
+
+Implemented interactive Excel slicers for dynamic data filtering.
+
+Available filters:
+
+- Year
+- Month
+- Region
+
+These filters allow users to explore sales performance across different time periods and geographical regions.
+
+### 5. 📈 Advanced Data Visualization
+
+The dashboard contains eight charts for different analytical perspectives, including:
+
+- Sales by City
+- Sales by Region
+- Sales by Customer Segment
+- Top 10 Products by Sales
+- Sales Performance Trends
+- Category-wise Sales Distribution
+- Daily Sales Analysis
+- Additional sales performance visualizations
+
+### 6. 📋 Pivot Table-Based Analysis
+
+Uses Excel PivotTables to organize and summarize sales information for dashboard reporting.
 
 ---
 
-## ✨ Key Features
+## 📂 Dataset Overview
 
-| Feature | Description |
+The workbook contains a structured sales dataset with **500 sales records and 24 columns**.
+
+| Data Category | Description |
 |---|---|
-| 🤖 AI Integration | Connects Excel with the Gemini API for AI-powered processing. |
-| 🧠 Custom AI Formulas | Executes AI prompts directly through custom VBA worksheet functions. |
-| ⚡ Automated Processing | Processes and categorizes multiple rows of unstructured text. |
-| 📊 Interactive Dashboard | Displays important business metrics through dynamic visualizations. |
-| 🎛️ Interactive Slicers | Filters dashboard data based on selected criteria. |
-| 📈 Dynamic Charts | Presents analytical insights using Excel charts. |
-| 🔄 Macro Automation | Uses VBA macros for dashboard actions and repetitive tasks. |
-| 🔐 API Configuration | Provides a dedicated configuration sheet for API credentials. |
+| Order Information | Order ID, Order Date, Ship Date |
+| Customer Information | Customer ID, Customer Name, Segment |
+| Location Information | Country, City, State, Postal Code, Region |
+| Product Information | Product ID, Category, Sub-Category, Product Name |
+| Sales Metrics | Sales, Quantity, Discount, Profit |
+| Time-Based Fields | Year, Month, Daily |
+
+**Dataset Period:** January 2024 – December 2025
+
+### 📊 Sample Dataset Performance
+
+The included dataset produces the following overall figures:
+
+| KPI | Value |
+|---|---:|
+| Total Sales | ₹371,843.47 |
+| Total Profit | ₹47,909.31 |
+| Profit Margin | 12.88% |
+| Total Quantity | 1,713 |
+| Total Records | 500 |
+
+*These figures represent the workbook's included dataset and may change when the underlying data is updated.*
 
 ---
 
 ## 🏗️ Technical Architecture
 
-The project follows a direct communication architecture between Microsoft Excel and an external AI service.
+The project follows an Excel-to-AI integration workflow using VBA and HTTP communication.
 
 ```text
-+-----------------------+
-|     Microsoft Excel   |
-|                       |
-|  Raw Data + AI UDFs   |
-+-----------+-----------+
-            |
-            v
-+-----------------------+
-|     Custom VBA        |
-|                       |
-| HTTP POST Requests    |
-| JSON Parsing          |
-| Response Handling     |
-+-----------+-----------+
-            |
-            v
-+-----------------------+
-|     External AI API   |
-|                       |
-|   Gemini API          |
-|   AI Processing       |
-+-----------+-----------+
-            |
-            v
-+-----------------------+
-|    JSON Response      |
-|                       |
-| AI-Generated Results  |
-+-----------+-----------+
-            |
-            v
-+-----------------------+
-|    Excel Workbook     |
-|                       |
-| Processed Data        |
-| Dashboard Insights    |
-+-----------------------+
+       USER INPUT
+           |
+           v
+  +----------------------+
+  |   Microsoft Excel    |
+  |                      |
+  |  Sales Data / Query  |
+  +----------+-----------+
+             |
+             v
+  +----------------------+
+  |    VBA Automation    |
+  |                      |
+  |  Data Processing     |
+  |  Sales Summary       |
+  |  API Communication   |
+  +----------+-----------+
+             |
+             v
+  +----------------------+
+  |    Google Gemini     |
+  |       AI API         |
+  |                      |
+  |  AI Data Analysis    |
+  |  Insight Generation  |
+  +----------+-----------+
+             |
+             v
+  +----------------------+
+  |   JSON Response      |
+  |                      |
+  |  Response Parsing    |
+  +----------+-----------+
+             |
+             v
+  +----------------------+
+  |    Excel Output      |
+  |                      |
+  |  AI Assistant        |
+  |  Dashboard Insights  |
+  +----------------------+
 ```
 
-### 🔍 How It Works
+### 🔍 Workflow Explanation
 
-1. Users enter raw data or AI prompts into Excel.
-2. Custom VBA functions receive the worksheet inputs.
-3. VBA sends HTTP POST requests to the configured AI API.
-4. The API processes the prompt and returns a JSON response.
-5. VBA parses the response and extracts the generated content.
-6. Excel displays the results directly in worksheet cells.
-7. The dashboard presents the processed data through KPIs, slicers, and charts.
-
----
-
-## 💡 Technical Highlights
-
-**1. Native Excel Formula Integration**
-
-Developed custom VBA User-Defined Functions (UDFs) to execute AI API requests directly within Excel cells, allowing AI operations alongside standard formulas such as `IF`, `VLOOKUP`, and `INDEX/MATCH`.
-
-**2. Automated Batch Processing**
-
-Utilized Excel's calculation engine to process, clean, enrich, and categorize unstructured text across multiple rows without requiring external Python scripts or CSV exports.
-
-**3. Direct REST API Communication**
-
-Implemented HTTP POST requests using the native Windows `MSXML2.XMLHTTP` library to communicate with external AI services.
-
-**4. JSON Response Parsing**
-
-Integrated custom JSON parsing to extract AI-generated responses and return structured results to Excel.
-
-**5. Interactive Dashboard Automation**
-
-Developed VBA macros, interactive slicers, KPI indicators, and dynamic charts to improve data exploration and reporting.
-
-**6. Minimal External Dependencies**
-
-Built primarily with native Excel VBA and Windows COM/HTTP libraries, avoiding the need for a separate Python runtime, external server, or third-party Excel add-ins.
+1. The user enters a business-related question in the AI Assistant worksheet.
+2. VBA prepares a structured summary from the sales dataset.
+3. The workbook sends the question and relevant sales summary to Google Gemini through an HTTP POST request.
+4. Gemini processes the information and generates an analytical response.
+5. VBA handles the API response and extracts the generated content.
+6. The result is displayed inside the Excel AI Assistant interface.
 
 ---
 
 ## 🛠️ Technology Stack
 
-| Category | Technologies |
+| Technology | Purpose |
 |---|---|
-| Spreadsheet Platform | Microsoft Excel |
-| Programming Language | VBA (Visual Basic for Applications) |
-| AI Integration | Google Gemini API |
-| Communication | REST API, HTTP POST |
-| Data Format | JSON |
-| HTTP Library | MSXML2.XMLHTTP |
-| Automation | Excel Macros & UDFs |
-| Visualization | Excel Dashboard, KPIs, Charts & Slicers |
-
-### 📋 Prerequisites
-
-- Windows Operating System
-- Microsoft Excel Desktop
-- Macro execution enabled
-- Active API key from a supported AI provider
-- Internet connection for API communication
+| Microsoft Excel | Data management and dashboard development |
+| VBA | Macro automation and programming |
+| Google Gemini AI | AI-powered data analysis |
+| REST API | Communication with the AI service |
+| JSON | API request and response handling |
+| MSXML2.ServerXMLHTTP.6.0 | HTTP communication |
+| PivotTables | Data summarization |
+| Excel Charts | Data visualization |
+| Excel Slicers | Interactive filtering |
 
 ---
 
-## 📁 Repository Structure
+## 📁 Workbook Structure
 
-```text
-AI-Powered-Excel-Automation/
-│
-├── 📄 Project.xlsm
-│   └── Main macro-enabled Excel workbook
-│
-├── 📄 Module1.bas
-│   └── VBA source code
-│       ├── Custom AI Functions
-│       ├── HTTP POST Requests
-│       └── JSON Response Parsing
-│
-├── 🖼️ dashboard.png
-│   └── Main dashboard preview
-│
-├── 🖼️ kpi.png
-│   └── KPI indicators preview
-│
-├── 🖼️ macros.png
-│   └── Macro buttons preview
-│
-├── 🖼️ slicers.png
-│   └── Interactive slicers preview
-│
-├── 🖼️ charts.png
-│   └── Charts and visualizations preview
-│
-└── 📄 README.md
-    └── Project documentation
-```
+The Excel project is organized into five worksheets.
+
+| Worksheet | Functionality |
+|---|---|
+| Dashboard | Interactive sales analytics dashboard |
+| Pivot | PivotTables and supporting calculations |
+| Sales Data | Raw sales records and calculated fields |
+| CONFIG | Gemini API key and model configuration |
+| AI Assistant | AI question input and generated responses |
+
+The VBA project also contains three code modules for automation and AI-related functionality.
 
 ---
 
-## 🚀 Installation & Setup Guide
+## 🚀 Installation & Setup
 
-Follow these steps to run the project on your computer.
+### Step 1: Download the Project
 
-### Step 1: Download the Repository
-
-Clone the repository or download it as a ZIP file.
+Clone the repository:
 
 ```bash
 git clone YOUR_GITHUB_REPOSITORY_URL
 ```
 
-Alternatively, download `Project.xlsm` directly from the repository.
+Alternatively, download `Project.xlsm` directly from GitHub.
 
-### Step 2: Unblock the Excel File
+### Step 2: Open the Workbook
 
-1. Right-click `Project.xlsm`.
-2. Select **Properties**.
-3. Under the General tab, locate the Security section.
-4. Check **Unblock**, if available.
-5. Click Apply and OK.
+- Open `Project.xlsm` using Microsoft Excel Desktop on Windows.
+- Review the file's source before enabling macros.
+- Enable macros if you trust the workbook.
 
-Only unblock files from sources you trust.
+### Step 3: Configure Google Gemini API
 
-### Step 3: Enable Macros
+1. Obtain your API key from Google AI Studio.
+2. Open the `CONFIG` worksheet.
+3. Enter your API key in cell `B2`.
+4. Check the Gemini model configuration in cell `B3`.
+5. Save the workbook.
 
-1. Open `Project.xlsm` using Microsoft Excel Desktop.
-2. Review the file's source and security warnings.
-3. Enable macros/content if you trust the workbook and its VBA code.
+**Note:** The shared GitHub version should contain a placeholder instead of a real API key.
 
-### Step 4: Configure Your API Key
+### Step 4: Explore the Dashboard
 
-1. Open the `CONFIG` worksheet.
-2. Navigate to cell `B2`.
-3. Replace `YOUR_API_KEY_HERE` with your own Gemini API key.
-4. Save the workbook.
+Open the `Dashboard` worksheet to explore:
 
-**Important:** Never share or upload a workbook containing your active API key.
+- Sales KPIs
+- Interactive charts
+- Year, Month and Region slicers
+- Dashboard automation controls
 
-### Step 5: Run the AI Assistant
+### Step 5: Use the AI Assistant
 
-1. Navigate to the `AI Assistant` worksheet.
-2. Enter your question or prompt in cell `B3`.
-3. Click the **ASK GEMINI** button.
+1. Open the `AI Assistant` worksheet.
+2. Enter your business question in cell `B3`.
+3. Click the `ASK GEMINI` button.
 4. Wait for the API response.
-5. View the AI-generated result directly in Excel.
+5. View the generated analysis in the response area.
 
 ---
 
-## 🔒 Security & Cost Management
+## 🔐 Security & API Usage
 
-**API Key Protection**
+**API Key Security**
 
-- Keep your actual API key private.
-- Never commit a workbook containing a live API key to GitHub.
-- Replace the API key with `YOUR_API_KEY_HERE` before sharing the workbook.
-- Review VBA source code and workbook configuration before distributing the project.
+- Never publish your personal API key on GitHub.
+- Keep credentials private.
+- Use a placeholder in the publicly shared workbook.
+- Configure your own API key before using the AI functionality.
+- If a key has already been exposed, revoke it and generate a replacement.
 
-**API Usage Optimization**
+**API Usage Management**
 
-AI API requests may consume usage quota or incur costs depending on the provider and your account.
-
-To avoid unnecessary repeated requests:
-
-1. Complete the required AI processing.
-2. Copy the generated results.
-3. Use **Paste Special → Values** to preserve the outputs.
-4. Avoid unnecessary recalculation of AI-powered formulas.
+- AI requests require an active internet connection.
+- API usage may be subject to provider quotas and pricing.
+- Avoid unnecessary repeated requests.
+- Review API responses and usage before running large-scale analysis.
 
 ---
 
 ## 🎯 Project Objectives
 
-- Integrate Generative AI into traditional spreadsheet workflows.
-- Reduce repetitive manual data-processing tasks.
-- Automate text classification and summarization.
-- Build interactive and dynamic Excel dashboards.
-- Demonstrate practical VBA and REST API integration.
-- Improve analytical efficiency through AI-assisted automation.
+- Integrate Generative AI into Microsoft Excel.
+- Automate repetitive business analytics operations.
+- Develop interactive and user-friendly dashboards.
+- Implement VBA-based automation.
+- Connect Excel with external AI services using REST APIs.
+- Generate meaningful business insights from structured sales data.
 
 ---
 
-## 🔮 Future Improvements
+## 🔮 Future Enhancements
 
-- Support for additional AI providers.
-- Advanced error handling and API response validation.
-- API request caching to reduce repeated calls.
-- Improved batch processing and performance optimization.
-- More advanced dashboard visualizations.
-- Enhanced API credential management.
+- Support for multiple AI providers.
+- Advanced AI-generated sales reports.
+- Improved API error handling and response validation.
+- API response caching.
+- Automated report generation.
+- Enhanced dashboard customization.
+- Advanced sales forecasting and predictive analytics.
 
 ---
 
@@ -301,17 +331,23 @@ To avoid unnecessary repeated requests:
 
 B.Sc. in Information Technology (Artificial Intelligence)
 
-Interested in Artificial Intelligence, Machine Learning, Data Analytics, and Automation.
+Interested in Artificial Intelligence, Machine Learning, Data Analytics, VBA Automation, and Generative AI.
 
 ---
 
-## ⭐ Support
+## ⭐ Support the Project
 
-If you find this project useful or interesting:
+If you find this project useful:
 
-- Give this repository a ⭐ Star.
-- Fork the repository.
-- Explore the VBA implementation.
-- Share your feedback and suggestions.
+- ⭐ Star this repository.
+- 🍴 Fork the project.
+- 💡 Share suggestions and improvements.
+- 🤝 Contribute to future enhancements.
 
-**Built with ❤️ using Microsoft Excel, VBA, and Generative AI.**
+---
+
+<p align="center">
+  <b>Built with ❤️ by Jahir Mondal</b>
+  <br/>
+  <i>Bringing Artificial Intelligence and Business Analytics Together.</i>
+</p>
