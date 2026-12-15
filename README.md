@@ -1,10 +1,5 @@
-# AI-Powered Excel Workbook
+📊 AI-Powered Excel Automation & Analytics Workbook
+Eliminating manual data processing in spreadsheets by embedding LLM capabilities directly into native Excel formulas via custom VBA.
 
-A macro-enabled Excel tool that connects directly to an AI API using custom VBA functions.
-
-## How to Run This Project
-1. Download `project.xlsm` from this repository.
-2. Right-click the downloaded file > **Properties** > check **Unblock** > click **OK** (this allows Windows to run the macros).
-3. Open `project.xlsm` in Microsoft Excel and click **Enable Content** on the yellow banner at the top.
-4. Go to cell **B1** and replace `YOUR_API_KEY_HERE` with your own API key.
-5. Press `Ctrl + Alt + F9` to refresh and run the AI functions.
+🖼️ Dashboard Preview
+![image alt](dashboard.png)
