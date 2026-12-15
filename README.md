@@ -340,9 +340,6 @@ Interested in Artificial Intelligence, Machine Learning, Data Analytics, VBA Aut
 If you find this project useful:
 
 - ⭐ Star this repository.
-- 🍴 Fork the project.
-- 💡 Share suggestions and improvements.
-- 🤝 Contribute to future enhancements.
 
 ---
 
