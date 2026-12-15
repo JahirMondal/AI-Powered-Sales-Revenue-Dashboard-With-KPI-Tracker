@@ -13,6 +13,7 @@ Slicers, Charts and Macro Buttons
 
 ![image alt](macros.png)
 ![image alt](slicers.png)
+![image alt](charts.png)
 
 📌 Executive Summary & Business Value
 Data analysts frequently lose hours exporting CSVs, cleaning unstructured text, and running repetitive classification or summarization tasks across external tools. This macro-enabled workbook (Project.xlsm) bridges that gap by connecting Microsoft Excel directly to an external AI API.
